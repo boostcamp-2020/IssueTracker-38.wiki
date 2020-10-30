@@ -6,7 +6,7 @@
 
 ## 1주차
 
-<details open>
+<details>
 <summary>자세히 보기</summary>
    
 - **월요일**
