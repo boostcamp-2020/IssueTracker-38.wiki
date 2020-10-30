@@ -26,3 +26,4 @@
   - [1주차 금요일 개발 분담](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-%EA%B0%9C%EB%B0%9C-%EB%B6%84%EB%8B%B4)
 </details>
 
+- [**회고**](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
