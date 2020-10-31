@@ -1,6 +1,6 @@
 ## [ 🏠 Home ](https://github.com/boostcamp-2020/IssueTracker-38/wiki)
 
-## [ 🤙 Ground Rule](https://github.com/boostcamp-2020/IssueTracker-38/wiki/Ground-Rule)
+### [ 🤙 Ground Rule](https://github.com/boostcamp-2020/IssueTracker-38/wiki/Ground-Rule)
 
 ------
 ## 📝 개발 문서
