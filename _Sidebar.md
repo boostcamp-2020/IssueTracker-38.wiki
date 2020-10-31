@@ -9,7 +9,7 @@
 
 ------
 
-##  데일리 스크럼
+## 🕙 데일리 스크럼
 
 <details>
 <summary> Week 1 </summary>
@@ -24,7 +24,7 @@
 </p>
 </details>
 
-## 데일리 개발분담
+## 🕛 데일리 개발분담
 
 <details>
 <summary> Week 1 </summary>
@@ -38,14 +38,14 @@
 </p>
 </details>
 
-## 피어세션 
+## 🕑 피어세션 
 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-with-37%EA%B7%B8%EB%A3%B9)
 
 </p>
 </details>
 
-## 회고
+## 🕕 회고
 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
