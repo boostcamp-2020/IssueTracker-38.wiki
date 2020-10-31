@@ -11,7 +11,7 @@
 
 ### 🟠 데일리 스크럼
 
-<details><summary> Week 1 </summary>
+<details><summary> > Week 1 </summary>
 <p>
 
 
@@ -26,7 +26,7 @@
 
 ### 🟣 데일리 개발분담
 
-<details><summary> Week 1 </summary>
+<details><summary> > Week 1 </summary>
 <p>
 
 
