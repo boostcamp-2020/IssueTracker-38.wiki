@@ -48,7 +48,7 @@
 </details>
 
 <details>
-<summary> Week 1 </summary>
+<summary> Week 2 </summary>
 <p>
 
 - [Day 01](https://github.com/boostcamp-2020/IssueTracker-38/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EA%B0%9C%EB%B0%9C-%EB%B6%84%EB%8B%B4)
