@@ -24,6 +24,15 @@
 </p>
 </details>
 
+<details>
+<summary> Week 2 </summary>
+<p>
+
+- [Day 01](https://github.com/boostcamp-2020/IssueTracker-38/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+</p>
+</details>
+
 ### 🕛 데일리 개발분담
 
 <details>
