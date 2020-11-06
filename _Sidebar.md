@@ -73,7 +73,8 @@
 
 ### 🕕 회고
 
-[Week 1](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+[Week 1](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)  
+[Week 2](https://github.com/boostcamp-2020/IssueTracker-38/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)  
 
 ---
 
