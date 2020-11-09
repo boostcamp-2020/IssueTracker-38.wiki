@@ -72,6 +72,16 @@
 </p>
 </details>
 
+<details>
+<summary> Week 3 </summary>
+<p>
+
+- [Day 01](https://github.com/boostcamp-2020/IssueTracker-38/wiki/3%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EA%B0%9C%EB%B0%9C-%EB%B6%84%EB%8B%B4)
+
+</p>
+</details>
+
+
 ### 🕑 피어세션 
 
 [Week 1](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-with-37%EA%B7%B8%EB%A3%B9)  
