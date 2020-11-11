@@ -7,7 +7,7 @@
 
 - [기획서 분석](https://github.com/boostcamp-2020/IssueTracker-38/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EB%AA%A9%ED%91%9C-%EA%B5%AC%ED%98%84-%EC%9D%BC%EC%A0%95)
 
-- [API 문서](https://web.postman.co/collections/11053667-c4b8dbcb-37a2-45b3-b62b-9179f2a9b1aa?version=latest&workspace=2be50684-bc68-4610-8af9-a247c470e576#40b9839a-7f18-468f-840d-050f05181acd)
+- [API 문서](https://documenter.getpostman.com/view/11053667/TVemAox3)
 
 ------
 
