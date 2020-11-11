@@ -43,6 +43,7 @@
 
 - [Day 01](https://github.com/boostcamp-2020/IssueTracker-38/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [Day 02](https://github.com/boostcamp-2020/IssueTracker-38/wiki/3%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9)  
+- [Day 03](https://github.com/boostcamp-2020/IssueTracker-38/wiki/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9)
 
 </p>
 </details>
@@ -79,7 +80,7 @@
 
 - [Day 01](https://github.com/boostcamp-2020/IssueTracker-38/wiki/3%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EA%B0%9C%EB%B0%9C-%EB%B6%84%EB%8B%B4)
 - [Day 02](https://github.com/boostcamp-2020/IssueTracker-38/wiki/3%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EA%B0%9C%EB%B0%9C-%EB%B6%84%EB%8B%B4)
-
+- [Day 03](https://github.com/boostcamp-2020/IssueTracker-38/wiki/3%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EA%B0%9C%EB%B0%9C-%EB%B6%84%EB%8B%B4)
 </p>
 </details>
 
