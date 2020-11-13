@@ -93,7 +93,7 @@
 
 [Week 1](https://github.com/boostcamp-2020/IssueTracker-38/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-with-37%EA%B7%B8%EB%A3%B9)  
 [Week 2](https://github.com/boostcamp-2020/IssueTracker-38/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-with-36%EA%B7%B8%EB%A3%B9)  
-
+[Week 3 치솔](https://github.com/boostcamp-2020/IssueTracker-38/wiki/Wee3_%ED%97%8C%EC%A3%BC&%EC%9D%80%EC%86%94)
 </p>
 </details>
 
